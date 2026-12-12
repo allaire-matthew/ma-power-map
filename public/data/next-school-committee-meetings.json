@@ -583,13 +583,13 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://danverspublicschools.org/school-committee/",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "danvers": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://danverspublicschools.org/school-committee/",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "dartmouth public schools": {
       "next_meeting": null,
@@ -1864,16 +1864,18 @@
       "status": "ok"
     },
     "peabody public schools": {
-      "next_meeting": null,
+      "next_meeting": "2026-12-12",
+      "additional_upcoming": [],
       "checked": "2026-12-12",
       "source_url": "https://peabody.k12.ma.us/calendar",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "peabody": {
-      "next_meeting": null,
+      "next_meeting": "2026-12-12",
+      "additional_upcoming": [],
       "checked": "2026-12-12",
       "source_url": "https://peabody.k12.ma.us/calendar",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "pembroke public schools": {
       "next_meeting": null,
@@ -2553,13 +2555,13 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.westonschools.org/school-committee/",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "weston": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.westonschools.org/school-committee/",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "westport public schools": {
       "next_meeting": null,
