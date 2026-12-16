@@ -1874,16 +1874,18 @@
       "status": "ok"
     },
     "peabody public schools": {
-      "next_meeting": null,
+      "next_meeting": "2026-12-16",
+      "additional_upcoming": [],
       "checked": "2026-12-16",
       "source_url": "https://peabody.k12.ma.us/calendar",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "peabody": {
-      "next_meeting": null,
+      "next_meeting": "2026-12-16",
+      "additional_upcoming": [],
       "checked": "2026-12-16",
       "source_url": "https://peabody.k12.ma.us/calendar",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "pembroke public schools": {
       "next_meeting": null,
