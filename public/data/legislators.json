@@ -1,6 +1,6 @@
 {
   "_schemaVersion": 1,
-  "_lastUpdated": "2026-08-04",
+  "_lastUpdated": "2026-12-22",
   "_notes": "us_house = 9 verified MA federal reps (manually maintained). ma_senate + ma_house = MA Legislature (current session), refreshed from malegislature.gov by scripts/refresh_legislators.py.",
   "us_house": {
     "2501": {
@@ -1325,7 +1325,7 @@
     },
     "25108": {
       "district_name": "13th Norfolk District",
-      "name": "Joshua Tarsky",
+      "name": "Josh Tarsky",
       "party": "D",
       "url": "https://malegislature.gov/Legislators/Profile/J_T1",
       "profile_id": "J_T1"
